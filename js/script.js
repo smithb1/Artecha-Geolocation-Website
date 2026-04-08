@@ -9,12 +9,12 @@
 // Firebase Config
 
 var config = {
-    apiKey: "AIzaSyDOk7L0dLkzPO9URTPw8-Wlr4-X-5LWVyg",
-    authDomain: "imsapp-c8d25.firebaseapp.com",
-    databaseURL: "https://imsapp-c8d25.firebaseio.com",
-    projectId: "imsapp-c8d25",
-    storageBucket: "imsapp-c8d25.appspot.com",
-    messagingSenderId: "537190783368"
+    apiKey: "none of your business",
+    authDomain: "you don't see anything here",
+    databaseURL: "redacted",
+    projectId: "move along, move along",
+    storageBucket: "these are not the droids you're looking for",
+    messagingSenderId: "beep boop"
 };
 firebase.initializeApp(config);
 
